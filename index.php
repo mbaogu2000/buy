@@ -18,7 +18,9 @@ switch ($pageurl) {
         echo '404 error page';
         break;
 }
-
+git branch -M main
+git remote add origin https://github.com/mbaogu2000/my-shop.git
+git push -u origin main
 ?>
 
 
